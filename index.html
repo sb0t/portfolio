@@ -4,9 +4,117 @@
         <meta charset="utf-8">
         <title>Portfolio</title>
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
     </head>
     <body>
-        Test
+        <ul id="nav">
+            <li><a href="#hero">Hero</a></li>
+            <li><a href="#art">Art</a></li>
+            <li><a href="#dev">Dev</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <section id="hero">
+            <img src="assets/hero.jpg" alt="Hero Image" id="hero">
+        </section>
+        <section id="art">
+            <h1>Composites</h1>
+            <h4>Adobe Photoshop photorealistic manipulations</h4>
+            <div class="projects">
+                <div class="box">
+                    <img src="assets/art1.jpg" alt="Art 1">
+                    <p>Art 1</p>
+                </div>
+                <div class="box">
+                    <img src="assets/art2.jpg" alt="Art 2">
+                    <p>Art 2</p>
+                </div>
+                <div class="box">
+                    <img src="assets/hero.jpg" alt="Art 3">
+                    <p>Art 3</p>
+                </div>
+            </div>
+        </section>
+        <section id="dev">
+            <h1>Development</h1>
+            <h4>Web development projects</h4>
+            <h5>Copyright (C) 2026 Stefano Bottero. All rights reserved.</h5>
+            <h5>PS C:\Users\sb0t></h5>
+            <ul id="dev-list">
+                <li><a href="pages/dev/project1.html">
+                    <p>proj01</p>
+                    <span class="preview"><img src="assets/art1.jpg" alt="Project 1 preview"></span>
+                    <span class="tags">art bingo bongo</span>
+                    <span class="desc">Project 1</span>
+                    <span class="prompt"></span>
+                </a></li>
+                <li><a href="pages/dev/drag-lab.html">
+                    <p>drag-lab</p>
+                    <span class="preview"><img src="assets/drag-lab-preview.gif" alt="Project 1 preview"></span>
+                    <span class="tags">webdev physics data</span>
+                    <span class="desc">Project 2</span>
+                    <span class="prompt"></span>
+                </a></li>
+                <li><a href="pages/dev/project3.html">
+                    <p>proj03</p>
+                    <span class="preview"><img src="assets/art1.jpg" alt="Project 1 preview"></span>
+                    <span class="tags">web development 2</span>
+                    <span class="desc">Project 3</span>
+                    <span class="prompt"></span>
+                </a></li>
+            </ul>
+            <p id="dev-empty-msg" class="hidden">none featured left!</p>
+            <button id="view-all-btn">View All</button>
+        </section>
+        <section id="about">
+            <h1>About Me</h1>
+            <div class="profile">
+                <img src="assets/art2.jpg" alt="Selfie" width="589" height="786">
+                <div>
+                    <h1>Stefano Bottero</h1>
+                    <p>Get to know me</p>
+                    <p>More about me</p>
+                    <div class="socials">
+                        <a href="https://www.linkedin.com/in/stefano-bottero-4a8123242/" target="_blank" class="social-btn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/sb0t/" target="_blank" class="social-btn">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.instagram.com/bystefano.bot/" target="_blank" class="social-btn">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@bystefano.bot/" target="_blank" class="social-btn">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="roots">
+            <h1>Roots</h1>
+            <h4>My journey</h4>
+        </section>
+        <section id="contact">
+            <h1>Contact</h1>
+            <h4>Let's get in touch</h4>
+            <form onsubmit="sendEmail(event)">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="name" placeholder="Name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Describe your project..." required></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+        <section>
+            <h4>© 2026 Stefano Bottero. All rights reserved.</h4>
+        </section>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
         <script src="main.js"></script>
     </body>
 </html>
