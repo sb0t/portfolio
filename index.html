@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1" charset="utf-8">
         <title>Portfolio</title>
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/home.css">
         <link rel="stylesheet" href="https://use.typekit.net/vtf0yol.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
     </head>
@@ -25,7 +26,7 @@
             <div class="eye-stage">
                 <img class="eye-in normal"  src="assets/hero/eye-in.png" alt="">
                 <img class="eye-in dilated" src="assets/hero/eye-in-dilated.png" alt="">
-                <canvas class="eye-gloss" width="1280" height="720"></canvas>
+                <img class="eye-gloss" src="assets/hero/eye-gloss.png" alt="">
                 <img class="eye-out" src="assets/hero/eye-out.png" alt="An eye that follows your cursor">
                 <img class="eye-closed" src="assets/hero/eye-closed.png" alt="...and also blinks">
             </div>
@@ -35,19 +36,19 @@
             <h4>Adobe Photoshop photorealistic manipulations</h4>
             <div class="projects">
                 <div class="box">
-                    <a href="pages/art/opera.html">
+                    <a href="pages/wip.html">
                         <img src="assets/comp/opera-black-hole.jpg" alt="Mod art for Opera GX">
                     </a>
                     <p>Mods for Opera GX ↗</p>
                 </div>
                 <div class="box">
-                    <a href="pages/art/sociale.html">
+                    <a href="pages/wip.html">
                         <img src="assets/comp/school-hoodie-back.jpg" alt="Fanart for Istituto Sociale">
                     </a>
                     <p>Fanart for Istituto Sociale ↗</p>
                 </div>
                 <div class="box">
-                    <a href="pages/art/fryeburg.html">
+                    <a href="pages/wip.html">
                         <img src="assets/comp/v1-school-wallpaper-low.jpg" alt="Work at Fryeburg Academy">
                     </a>
                     <p>Work at Fryeburg Academy ↗</p>
@@ -60,27 +61,45 @@
             <h5>Copyright (C) 2026 Stefano Bottero. All rights reserved.</h5>
             <h5>PS C:\Users\sb0t></h5>
             <ul id="dev-list">
-                <li><a href="pages/dev/poli.html">
-                    <p>poli∗</p>
-                    <span class="preview"><img src="assets/art1.jpg" alt="Project 1 preview"></span>
-                    <span class="tags">polytechnic notes</span>
-                    <span class="desc">python, w.i.p: [c, physics, math, chemistry]</span>
-                    <span class="prompt"></span>
-                </a></li>
-                <li><a href="https://github.com/sb0t/drag-lab">
-                    <p>drag-lab</p>
-                    <span class="preview"><img src="assets/dev/drag-lab-preview.gif" alt="Project 1 preview"></span>
-                    <span class="tags">frontend physics</span>
-                    <span class="desc">interactive projectile drag simulator</span>
-                    <span class="prompt"></span>
-                </a></li>
-                <li><a href="https://github.com/sb0t/cak3">
-                    <p>cak3</p>
-                    <span class="preview"><img src="assets/dev/cak3-preview.gif" alt="Project 1 preview"></span>
-                    <span class="tags">frontend threejs</span>
-                    <span class="desc">3D gift for my mom's birthday</span>
-                    <span class="prompt"></span>
-                </a></li>
+                <li>
+                    <a href="pages/wip.html">
+                        <p>poli∗</p>
+                        <span class="preview"><img src="assets/art1.jpg" alt="Poli∗ preview"></span>
+                        <span class="tags">polytechnic notes</span>
+                        <span class="desc">python, w.i.p: [c, physics, math, chemistry]</span>
+                        <span class="prompt"></span>
+                    </a>
+                    <div class="actions">
+                        <button type="button" class="yes">yes</button>
+                        <button type="button" class="no">no</button>
+                    </div>
+                </li>
+                <li>
+                    <a href="https://github.com/sb0t/drag-lab">
+                        <p>drag-lab</p>
+                        <span class="preview"><img src="assets/dev/drag-lab-preview.gif" alt="Drag lab preview"></span>
+                        <span class="tags">frontend physics</span>
+                        <span class="desc">interactive projectile drag simulator</span>
+                        <span class="prompt"></span>
+                    </a>
+                    <div class="actions">
+                        <button type="button" class="yes">yes</button>
+                        <button type="button" class="no">no</button>
+                    </div>
+                </li>
+                <li>
+                    <a href="https://github.com/sb0t/cak3">
+                        <p>cak3</p>
+                        <span class="preview"><img src="assets/dev/cak3-preview.gif" alt="Cak3 preview"></span>
+                        <span class="tags">frontend threejs</span>
+                        <span class="desc">3D gift for my mom's birthday</span>
+                        <span class="prompt"></span>
+                    </a>
+                    <div class="actions">
+                        <button type="button" class="yes">yes</button>
+                        <button type="button" class="no">no</button>
+                    </div>
+                </li>
             </ul>
             <p id="dev-empty-msg" class="hidden">no features left!</p>
             <!-- <button id="view-all-btn">View All</button> -->
@@ -121,8 +140,10 @@
         </section>
         <section>
             <h4>© 2026 Stefano Bottero. All rights reserved.</h4>
+            <img class="wire" src="assets/barbed-wire.png" alt="Barbed wire">
         </section>
         <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-        <script src="main.js"></script>
+        <script src="js/common.js"></script>
+        <script src="js/home.js"></script>
     </body>
 </html>

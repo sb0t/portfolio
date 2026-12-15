@@ -1,0 +1,25 @@
+.wip-main {
+    min-height: calc(100svh - 56px);   /* viewport minus the navbar */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px 56px;              /* bottom padding keeps it optically centered */
+}
+.wip-main h1 {
+    font-size: clamp(40px, 9vw, 96px);
+    margin-bottom: 16px;
+}
+.wip-main p {
+    font-family: 'Space Mono', monospace;
+    font-size: clamp(16px, 2.5vw, 22px);
+    color: var(--secondary-color);
+}
+.wip-main p::after {                   /* blinking terminal cursor, matches your dev section */
+    content: "_";
+    margin-left: 2px;
+    color: var(--primary-accent-color);
+    animation: wip-blink 1s step-end infinite;
+}
+@keyframes wip-blink { 50% { opacity: 0; } }
