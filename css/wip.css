@@ -14,7 +14,8 @@
 .wip-main p {
     font-family: 'Space Mono', monospace;
     font-size: clamp(16px, 2.5vw, 22px);
-    color: var(--secondary-color);
+    /* color: var(--secondary-color); */
+    color: var(--primary-accent-color);
 }
 .wip-main p::after {                   /* blinking terminal cursor, matches your dev section */
     content: "_";

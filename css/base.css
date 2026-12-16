@@ -138,6 +138,12 @@ html, body, a, button, input, [role="button"] {
 }
 
 /* Footer */
+footer {
+    margin-top: 75px;
+}
+footer h4 {
+    margin: 0 25px 30px;
+}
 img.wire {
     width: 100%;
     height: auto;
@@ -158,6 +164,8 @@ img.wire {
     h4, h5 { font-size: 18px; }
     section:not(#hero) { margin: 40px 18px 60px; }
     section[id] { scroll-margin-top: 60px; }
+    footer { margin-top: 60px; }
+    footer h4 { margin: 0 18px 20px; }
 
     ul#nav {
         justify-content: center;

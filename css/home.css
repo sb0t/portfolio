@@ -36,6 +36,9 @@
     z-index: 4;
     clip-path: inset(22% 0 78% 0);          /* hidden */
     transition: clip-path .18s ease-out;    /* opening */
+
+    -webkit-mask-image: radial-gradient(ellipse 40% 32% at 55% 50%, #000 60%, transparent 100%);
+    mask-image: radial-gradient(ellipse 40% 32% at 55% 50%, #000 60%, transparent 100%);
 }
 .eye-hero.is-blinking .eye-closed {
     clip-path: inset(22% 0 22% 0);          /* closed */
@@ -102,6 +105,10 @@ ul#dev-list li.active-hover {
     white-space: nowrap;
     overflow: hidden;
     transition: max-height 0.2s ease-out, opacity 0.2s ease-out;
+}
+#dev-list li a p,
+.tags, .desc, .prompt {
+    font-family: 'Space Mono', monospace;
 }
 .tags.reveal, .desc.reveal, .prompt.reveal {
     max-height: 2em;
@@ -175,6 +182,9 @@ ul#dev-list li.active-hover {
 }
 .profile div p {
     margin-top: 20px;
+}
+.bio {
+    max-width: 55ch;
 }
 .socials {
     margin-top: 30px;
