@@ -26,9 +26,13 @@ if(dot && follower && !isTouch) {
     requestAnimationFrame(render);
   })();
 
-  document.querySelectorAll('button, a, input[type="submit"], .btn').forEach(el => {
-    el.addEventListener('mouseenter', () => follower.classList.add('hovering'));
-    el.addEventListener('mouseleave', () => follower.classList.remove('hovering'));
+  document.addEventListener('mouseover', (e) => {
+    const isHoverTarget = e.target.closest('button, a, input[type="submit"], .btn');
+    if (isHoverTarget) {
+      follower.classList.add('hovering');
+    } else {
+      follower.classList.remove('hovering');
+    }
   });
 }
 

@@ -1,0 +1,53 @@
+.sociale-main {
+    min-height: calc(100svh - 56px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* gap: 50px; */
+    padding: 0 20px 56px;
+}
+.sociale-main div h1 {
+    margin-bottom: 8px;
+}
+.sociale-main div p {
+    max-width: 50ch;
+    margin-bottom: 24px;
+}
+.gallery {
+    position: relative;
+}
+#graphic, #mockup {
+    display: block;
+    width: 800px;
+    height: auto;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+#mockup {
+    width: 1000px;
+}
+#graphic.btn, #mockup.btn {
+    position: absolute;
+    width: 600px;
+    left: 500px;
+    bottom: -150px;
+    rotate: 30deg;
+    z-index: 1;
+}
+#graphic.btn {
+    width: 350px;
+    left: 670px;
+    bottom: -200px;
+}
+
+/* Small screens */
+@media (max-width: 768px) {
+    .sociale-main { flex-direction: column; text-align: center; margin-top: 30px; gap: 20px; }
+    .sociale-main div p { margin-inline: auto; }
+    .gallery { width: 100%; max-width: 320px; height: auto; }
+
+    #graphic { width: 100%; margin-inline: auto; }
+    #mockup  { width: 125%; margin-left: -12.5%; }    
+
+    #mockup.btn  { width: 60%; left: auto; right: -25%; bottom: -15%; }
+    #graphic.btn { width: 35%; left: auto; right: -5%; bottom: -15%; }
+}
