@@ -1,4 +1,4 @@
-.sociale-main {
+main {
     min-height: calc(100svh - 56px);
     display: flex;
     align-items: center;
@@ -6,10 +6,10 @@
     /* gap: 50px; */
     padding: 0 20px 56px;
 }
-.sociale-main div h1 {
+main div h1 {
     margin-bottom: 8px;
 }
-.sociale-main div p {
+main div p {
     max-width: 50ch;
     margin-bottom: 24px;
 }
@@ -41,9 +41,9 @@
 
 /* Small screens */
 @media (max-width: 768px) {
-    .sociale-main { flex-direction: column; text-align: center; margin-top: 30px; gap: 20px; overflow-x: clip; }
-    .sociale-main div p { margin-inline: auto; }
-    .gallery { width: 100%; max-width: 320px; aspect-ratio: 25/33; margin-bottom: 70px; overflow-anchor: none; }
+    main { flex-direction: column; text-align: center; margin-top: 30px; gap: 20px; overflow-x: clip; }
+    main div p { margin-inline: auto; }
+    .gallery { width: 100%; max-width: 320px; aspect-ratio: 25/33; margin-bottom: 35px; overflow-anchor: none; }
 
     #graphic { width: 100%; margin-inline: auto; }
     #mockup  { width: 125%; margin-left: -12.5%; }    

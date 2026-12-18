@@ -1,0 +1,148 @@
+main {
+    min-height: calc(100svh - 56px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px 56px;
+}
+h1 {
+    margin-bottom: 20px;
+}
+p {
+    margin-bottom: 10px;
+}
+#installs {
+    font-size: 30px;
+}
+.gallery {
+    display: grid;
+    gap: 60px 80px;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 100px;
+}
+.box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+.pano {
+    position: relative;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    border: 1px solid var(--mid-color);
+    transition: border-color .3s, box-shadow .3s;
+}
+.pano:hover {
+    border: 1px solid var(--primary-accent-color);
+    box-shadow: 0 0 25px -6px var(--primary-accent-color);
+}
+.pano img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: grayscale(100%);
+    transition: filter .5s ease-in-out;
+}
+.pano:hover img { filter: grayscale(0%); }
+.pano .viewer {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .4s ease;
+}
+.pano.active .viewer {
+    opacity: 1;
+    pointer-events: auto;
+}
+.pano .veil {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background: rgba(8, 7, 10, .6);
+    color: var(--primary-accent-color);
+    font-family: 'Space Mono', monospace;
+    font-size: clamp(14px, 2vw, 18px);
+    letter-spacing: .06em;
+    opacity: 0;
+    transition: opacity .3s ease;
+}
+.pano:hover .veil, .pano .veil:focus-visible { opacity: 1; }
+.pano.active .veil { display: none; }
+@media (hover: none) {
+    .pano .veil { opacity: 1; background: rgba(8, 7, 10, .35); }
+}
+.pano-exit {
+    display: none;
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    z-index: 5;
+    width: 26px;
+    height: 26px;
+    color: var(--primary-color);
+    font-size: 12px;
+    background-color: var(--bg-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 3px;
+}
+.pano.active .pano-exit { display: block; }
+
+.pano .pnlm-control, .pano .pnlm-fullscreen-toggle-button {
+    background-color: var(--bg-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 3px;
+}
+.pano .pnlm-zoom-in:hover, .pano .pnlm-zoom-out:hover, .pano .pnlm-fullscreen-toggle-button:hover {
+    background-color: var(--bg-color);
+}
+
+.pano .pnlm-fullscreen-toggle-button-inactive,
+.pano .pnlm-fullscreen-toggle-button-active,
+.pano .pnlm-zoom-in,
+.pano .pnlm-zoom-out {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 14px;
+}
+.pano .pnlm-fullscreen-toggle-button-inactive {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6'/%3E%3C/svg%3E");
+}
+.pano .pnlm-fullscreen-toggle-button-active {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='M9 3v6H3M15 3v6h6M21 15h-6v6M3 15h6v6'/%3E%3C/svg%3E");
+}
+.pano .pnlm-zoom-in {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E");
+}
+.pano .pnlm-zoom-out {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='M5 12h14'/%3E%3C/svg%3E");
+}
+
+.pano .pnlm-zoom-controls { display: none !important; }
+.pano.fs .pnlm-zoom-controls { display: block !important; }
+
+.btn {
+    background-color: var(--bg-color);
+    color: var(--primary-color);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, monospace;
+    font-size: 1em;
+    text-decoration: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.btn:hover {
+    color: var(--primary-accent-color);
+    border: 1px solid var(--primary-accent-color);
+}

@@ -1,5 +1,6 @@
 :root {
     --bg-color: #08070a;
+    --mid-color: rgba(242, 239, 233, .25);
     --primary-color: #f2efe9;
     --secondary-color: #b8a98a;
     --primary-accent-color: #c9f24c;
@@ -162,9 +163,9 @@ img.wire {
     body { font-size: 18px; line-height: 1.5; }
     h1 { font-size: 40px; margin-bottom: 20px; }
     h4, h5 { font-size: 18px; }
-    section:not(#hero) { margin: 40px 18px 60px; }
+    section:not(#hero) { margin: 40px 18px 20px; }
     section[id] { scroll-margin-top: 60px; }
-    footer { margin-top: 60px; }
+    footer { margin-top: 60px; margin-bottom: 30px; }
     footer h4 { margin: 0 18px 20px; }
 
     ul#nav {

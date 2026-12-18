@@ -27,7 +27,7 @@ if(dot && follower && !isTouch) {
   })();
 
   document.addEventListener('mouseover', (e) => {
-    const isHoverTarget = e.target.closest('button, a, input[type="submit"], .btn');
+    const isHoverTarget = e.target.closest('button, a, input[type="submit"], .btn, .pnlm-controls');
     if (isHoverTarget) {
       follower.classList.add('hovering');
     } else {

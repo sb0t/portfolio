@@ -297,6 +297,23 @@ document.addEventListener("keydown", e => {
     else if (key === "n") dismiss(activeLi);
 });
 
+// Portrait
+const portrait = document.querySelector(".portrait");
+const video = portrait.querySelector("video");
+let fadeTimeout;
+
+portrait.addEventListener("click", () => {
+  const isPlaying = portrait.classList.toggle("is-playing");
+  if(isPlaying) {
+    clearTimeout(fadeTimeout);
+    video.play();
+  } else {
+    fadeTimeout = setTimeout(() => {
+      video.pause();
+    }, 600)
+  }
+});
+
 // Contact Email
 emailjs.init({
     publicKey: "jbH1CfdqVceg4mMwS",
